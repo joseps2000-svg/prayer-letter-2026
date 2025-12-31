@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026년 조환준·이승민 선교사 기도편지</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 10px 50px rgba(0,0,0,0.15);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header::before {
+            content: '✝';
+            position: absolute;
+            top: 20px;
+            right: 40px;
+            font-size: 80px;
+            opacity: 0.2;
+        }
+        
+        .header::after {
+            content: '✝';
+            position: absolute;
+            bottom: 20px;
+            left: 40px;
+            font-size: 80px;
+            opacity: 0.2;
+        }
+        
+        .header h1 {
+            font-family: 'Noto Serif KR', serif;
+            font-size: 2.5em;
+            font-weight: 700;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        .header .subtitle {
+            font-size: 1.2em;
+            font-weight: 300;
+            opacity: 0.95;
+        }
+        
+        .content {
+            padding: 50px 40px;
+        }
+        
+        .section {
+            margin-bottom: 50px;
+        }
+        
+        .section-title {
+            font-family: 'Noto Serif KR', serif;
+            font-size: 1.8em;
+            color: #667eea;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #667eea;
+            font-weight: 600;
+        }
+        
+        .section-content {
+            font-size: 1.1em;
+            line-height: 2;
+            color: #444;
+            text-align: justify;
+        }
+        
+        .photo-section {
+            margin: 40px 0;
+        }
+        
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .photo-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .photo-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        
+        .photo-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .photo-item.large {
+            grid-column: span 2;
+        }
+        
+        .photo-item.large img {
+            height: 400px;
+        }
+        
+        .photo-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.8));
+            color: white;
+            padding: 30px 15px 15px;
+            font-size: 0.95em;
+            text-align: center;
+        }
+        
+        .prayer-box {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 35px;
+            border-radius: 15px;
+            margin: 40px 0;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .prayer-box h3 {
+            font-family: 'Noto Serif KR', serif;
+            font-size: 1.6em;
+            color: #c0392b;
+            margin-bottom: 25px;
+            text-align: center;
+            font-weight: 700;
+        }
+        
+        .prayer-item {
+            background: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            border-left: 5px solid #c0392b;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+        
+        .prayer-item:last-child {
+            margin-bottom: 0;
+        }
+        
+        .prayer-item::before {
+            content: '🙏';
+            margin-right: 10px;
+            font-size: 1.2em;
+        }
+        
+        .prayer-item p {
+            display: inline;
+            line-height: 1.8;
+        }
+        
+        .support-box {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            padding: 35px;
+            border-radius: 15px;
+            margin: 40px 0;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .support-box h3 {
+            font-family: 'Noto Serif KR', serif;
+            font-size: 1.6em;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .support-box p {
+            font-size: 1.1em;
+            margin-bottom: 15px;
+            color: #34495e;
+        }
+        
+        .account-info {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            font-size: 1.3em;
+            font-weight: 600;
+            color: #2c3e50;
+            display: inline-block;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            margin-top: 10px;
+        }
+        
+        .closing {
+            background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 50px;
+        }
+        
+        .closing p {
+            font-size: 1.15em;
+            line-height: 2;
+            color: #2c3e50;
+            margin-bottom: 30px;
+        }
+        
+        .signature {
+            font-family: 'Noto Serif KR', serif;
+            font-size: 1.4em;
+            font-weight: 600;
+            color: #667eea;
+            margin-top: 30px;
+        }
+        
+        .footer {
+            background: #34495e;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            font-size: 0.95em;
+        }
+        
+        .divider {
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #667eea, transparent);
+            margin: 50px 0;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .container {
+                box-shadow: none;
+                max-width: 100%;
+            }
+            
+            .photo-item:hover {
+                transform: none;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header {
+                padding: 40px 20px;
+            }
+            
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .content {
+                padding: 30px 20px;
+            }
+            
+            .section-title {
+                font-size: 1.5em;
+            }
+            
+            .section-content {
+                font-size: 1em;
+            }
+            
+            .photo-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            
+            .photo-item.large {
+                grid-column: span 1;
+            }
+            
+            .photo-item img,
+            .photo-item.large img {
+                height: 250px;
+            }
+            
+            .prayer-box,
+            .support-box {
+                padding: 25px 20px;
+            }
+            
+            .account-info {
+                font-size: 1.1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>사랑하는 동역자님들께</h1>
+            <p class="subtitle">2026년 새해 기도편지</p>
+        </div>
+        
+        <!-- Content -->
+        <div class="content">
+            <!-- 인사말 -->
+            <div class="section">
+                <div class="section-content">
+                    <p style="font-size: 1.2em; font-weight: 500; color: #667eea; margin-bottom: 20px;">2026년 새해가 밝았습니다.</p>
+                    <p>한 해를 보내고 새해를 맞이하는 이 시간, 가장 먼저 동역자님들의 얼굴이 떠오릅니다. 지난 세월 동안 한결같이 저희 가족을 기도로 붙들어 주시고, 사랑으로 동행해 주신 동역자님들께 마음 깊이 감사드립니다.</p>
+                </div>
+            </div>
+            
+            <div class="divider"></div>
+            
+            <!-- 캄보디아 11년 -->
+            <div class="section">
+                <h2 class="section-title">캄보디아에서의 11년</h2>
+                <div class="section-content">
+                    <p>캄보디아의 뜨거운 햇살 아래서 11년을 보냈습니다. 그 시간들을 돌아보면, 힘들고 지칠 때마다 동역자님들의 기도가 저희를 일으켜 세웠습니다. 보이지 않는 곳에서 흘려주신 눈물의 기도들이, 멀리서 보내주신 따뜻한 격려의 말씀들이, 저희에게는 사막의 오아시스 같은 위로였습니다. 동역자님들이 계셨기에 저희가 그 길을 끝까지 걸어갈 수 있었습니다.</p>
+                </div>
+            </div>
+            
+            <!-- 가족 및 부부 사진 -->
+            <div class="photo-section">
+                <div class="photo-grid">
+                    <div class="photo-item">
+                        <img src="https://imgur.com/hKbrN6r.jpg" alt="조환준·이승민 선교사 가족">
+                        <div class="photo-caption">하나님의 은혜로 함께 걸어온 선교사 가족</div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="https://imgur.com/RhdoHTv.jpg" alt="선교사 부부">
+                        <div class="photo-caption">캄보디아에서의 소중한 추억들</div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="https://imgur.com/h5kgsLO.jpg" alt="선교사 부부">
+                        <div class="photo-caption">사역 현장에서 함께 걸어가는 동역자</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="divider"></div>
+            
+            <!-- 한국 사역 -->
+            <div class="section">
+                <h2 class="section-title">한국에서의 새로운 시작</h2>
+                <div class="section-content">
+                    <p>한국에 돌아온 지 1년이 되었습니다. 그동안 자주 안부를 전하지 못해 마음이 무거웠습니다. 낯설면서도 익숙한 이 땅에서 다시 뿌리를 내리는 일이 생각보다 쉽지 않았습니다. 하지만 하나님께서는 저희를 망원교회로 인도하셨고, 그곳에서 청년들과 선교 동원 사역을 감당하는 새로운 소명을 주셨습니다.</p>
+                    <br>
+                    <p>캄보디아에서 만났던 한 영혼 한 영혼의 얼굴들이 아직도 선명합니다. 그들과 함께 울고 웃으며 나누었던 하나님 나라의 꿈이 이제는 이곳 청년들과 함께 이어지고 있습니다. 선교지는 달라졌지만, 하나님께서 저희에게 주신 그 마음은 여전히 뜨겁게 타오르고 있습니다.</p>
+                </div>
+            </div>
+            
+            <!-- 망원교회 사역 사진들 -->
+            <div class="photo-section">
+                <div class="photo-grid">
+                    <div class="photo-item large">
+                        <img src="https://imgur.com/y6rb7MN.jpg" alt="망원교회 예배">
+                        <div class="photo-caption">망원교회 예배 - 말씀을 전하는 조환준 선교사 (Sola Fide, Sola Gratia, Sola Scriptura)</div>
+                    </div>
+                    <div class="photo-item large">
+                        <img src="https://imgur.com/iTF7cMw.jpg" alt="망원교회 청년부">
+                        <div class="photo-caption">망원교회 청년부와 함께 - 하나님 나라를 꿈꾸는 청년들</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <div class="section-content">
+                    <p>동역자님들께서 보내주신 기도의 씨앗들이 이제 이 땅에서도 싹을 틔우고 있습니다. 사진으로 함께 보내드린 사역의 현장들이 그 작은 증거입니다. 동역자님들과 함께 꿈꾸었던 하나님 나라가 여전히 확장되고 있음을 함께 기뻐해 주시면 감사하겠습니다.</p>
+                </div>
+            </div>
+            
+            <!-- 선교 동원 사역 사진들 -->
+            <div class="photo-section">
+                <div class="photo-grid">
+                    <div class="photo-item large">
+                        <img src="https://imgur.com/gX4c3JS.jpg" alt="선교 봉사">
+                        <div class="photo-caption">선교 동원 사역 - 이 땅에 하나님의 사랑으로 섬기다</div>
+                    </div>
+                    <div class="photo-item large">
+                        <img src="https://imgur.com/qEYLQvG.jpg" alt="청년 모임">
+                        <div class="photo-caption">청년들과 함께하는 교제와 나눔의 시간</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="divider"></div>
+            
+            <!-- 기도제목 -->
+            <div class="prayer-box">
+                <h3>동역자님들께 기도 부탁드립니다</h3>
+                <div class="prayer-item">
+                    <p>캄보디아 선교에 이어 국내 선교의 분명한 방향성이 세워지고, 청년들이 선교의 소명을 발견하며 하나님 나라 확장에 동참하는 역사가 일어나도록 기도 부탁드립니다.</p>
+                </div>
+                <div class="prayer-item">
+                    <p>지난 11년간의 선교 경험과 그 가운데 하나님께서 주신 마음과 열정이 다음 사역으로 온전히 이어지며, 날마다 주님의 음성에 민감하게 반응하는 사역자로 살아갈 수 있도록 기도해 주십시오.</p>
+                </div>
+                <div class="prayer-item">
+                    <p>아내 이승민 선교사의 건강을 위해, 그리고 하임이와 하람이가 한국 생활에 잘 적응하며 학업의 어려움 없이 건강하게 자라고, 무엇보다 가정 안에서 날마다 하나님 나라를 꿈꾸며 신앙 안에서 성장해 갈 수 있도록 기도 부탁드립니다.</p>
+                </div>
+            </div>
+            
+            <!-- 후원 안내 -->
+            <div class="support-box">
+                <h3>후원 계좌 안내</h3>
+                <p>기존에 사용하던 FMB 계좌가 곧 종료될 예정입니다.</p>
+                <p>계속해서 후원을 원하시는 분들은 아래 개인 계좌로 보내주시면 감사하겠습니다.</p>
+                <div class="account-info">
+                    기업은행 575-001-883-02016<br>
+                    예금주: 조환준
+                </div>
+            </div>
+            
+            <!-- 마무리 -->
+            <div class="closing">
+                <p>동역자님들이 계셔서 저희는 외롭지 않았습니다. 동역자님들의 기도가 있었기에 저희는 포기하지 않을 수 있었습니다. 이 모든 것이 하나님의 은혜이며, 동역자님들을 통해 부어주신 하나님의 사랑임을 고백합니다.</p>
+                <p>2026년 한 해도 함께 걸어가 주시겠습니까? 저희는 여전히 동역자님들의 기도가 필요합니다. 앞으로도 주님께서 맡겨주신 사명을 감당하며, 동역자님들과 함께 하나님 나라의 아름다운 이야기를 계속 써 내려가기를 소망합니다.</p>
+                <p>동역자님들의 가정 위에 하나님의 따뜻한 임재가 충만하시고, 새해에도 주님 안에서 참된 기쁨과 평안을 누리시기를 간절히 축복합니다.</p>
+                <p style="margin-top: 30px; font-style: italic;">언제나 기도로, 마음으로 함께하겠습니다. 진심으로 감사드립니다.</p>
+                <div class="signature">
+                    조환준 · 이승민 선교사 가족 올림
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <p>주님의 이름으로 평안을 빕니다</p>
+            <p style="margin-top: 10px; font-size: 0.9em; opacity: 0.8;">✝ 2026년 새해 기도편지 ✝</p>
+        </div>
+    </div>
+</body>
+</html>
